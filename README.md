@@ -50,7 +50,7 @@ Three workstreams took the group to IBC 2026, and all three carry on past it. Wh
 
 **2. Digital Twin and Experimentation** (lead: Ian Nock, IET). A parametric model of streaming infrastructure energy use, built in SciLab, that forecasts energy, cost and carbon under different configurations. It lets us test a hypothesis before touching production, and it is where we quantify wasteful patterns rather than just naming them. Models to be licensed under a GPL3.0 license varied for Private Source Available to follow agreed approach that contributors only have access to source.
 
-**3. Agentic AI Operational Recommendations** (lead: François Polarczyk, Accedo). Built on Accedo Compose, this turns the model's scenarios into supply-chain-aware recommendations, with humans in the loop and guardrails on quality, cost and carbon.
+**3. Agentic AI Operational Recommendations** (lead: François Polarczyk, independent). Built on Accedo Compose, this turns the model's scenarios into supply-chain-aware recommendations, with humans in the loop and guardrails on quality, cost and carbon.
 
 Licensing follows the same open spirit throughout: the framework and instrumentation library under Apache 2.0, the model under open-source terms, shared data under agreed copyright terms.
 
