@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1240 646" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ecoflow X simplified marchitecture">
+<rect x="14" y="14" width="1212" height="618" rx="20" style="fill:#011014;stroke:#15343B;stroke-width:1"/>
+<text x="44" y="58" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:30px;font-weight:800;fill:#FCFCFC">ecoflow<tspan style="fill:#00BCE7"> X</tspan></text>
+<text x="44" y="96" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.5px">THE STREAMING VALUE CHAIN</text>
+<rect x="44.0" y="108" width="182.0" height="62" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="135.0" y="135" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;font-weight:700;fill:#FCFCFC">Origin / Source</text>
+<text x="135.0" y="153" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">ingest · archive</text>
+<rect x="238.0" y="108" width="182.0" height="62" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="329.0" y="135" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;font-weight:700;fill:#FCFCFC">Encode / Package</text>
+<text x="329.0" y="153" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">ABR ladders · DRM</text>
+<rect x="432.0" y="108" width="182.0" height="62" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="523.0" y="135" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;font-weight:700;fill:#FCFCFC">Delivery</text>
+<text x="523.0" y="153" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">CDN · mABR · P2P</text>
+<rect x="626.0" y="108" width="182.0" height="62" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="717.0" y="135" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;font-weight:700;fill:#FCFCFC">Access Network</text>
+<text x="717.0" y="153" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">ISP · Wi-Fi · mobile</text>
+<rect x="820.0" y="108" width="182.0" height="62" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="911.0" y="135" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;font-weight:700;fill:#FCFCFC">Player / Client</text>
+<text x="911.0" y="153" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">eco UI · audio-only</text>
+<rect x="1014.0" y="108" width="182.0" height="62" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="1105.0" y="135" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;font-weight:700;fill:#FCFCFC">Device / Display</text>
+<text x="1105.0" y="153" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">HDR/SDR · brightness</text>
+<text x="1196" y="192" text-anchor="end" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#00BCE7">energy signals flow up ↑</text>
+<text x="44" y="192" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.5px">THE THREE WORKSTREAMS  ·  ADDITIVE, EACH FEEDS THE NEXT</text>
+<rect x="44" y="208" width="1080" height="90" rx="12" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<rect x="44" y="208" width="6" height="90" rx="3" style="fill:#00BCE7"/>
+<text x="70" y="238" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:22px;font-weight:800;fill:#00BCE7">1</text>
+<text x="96" y="238" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;font-weight:700;fill:#FCFCFC">Sustainability Observability Framework</text>
+<text x="96" y="258" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12px;font-weight:500;fill:#A6BABF">Standardised energy signals across the whole chain.</text>
+<text x="96" y="280" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7">Lead: Kristan Bullett, HNR</text>
+<rect x="868.4" y="260" width="239.60000000000002" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="988.2" y="275" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">Open instrumentation library (OSS)</text>
+<rect x="704.0" y="260" width="156.4" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="782.2" y="275" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">Collectors &amp; adapters</text>
+<rect x="578.0" y="260" width="118.0" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="637.0" y="275" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">Signal taxonomy</text>
+<rect x="44" y="310" width="1080" height="90" rx="12" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<rect x="44" y="310" width="6" height="90" rx="3" style="fill:#4B4DED"/>
+<text x="70" y="340" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:22px;font-weight:800;fill:#4B4DED">2</text>
+<text x="96" y="340" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;font-weight:700;fill:#FCFCFC">Digital Twin &amp; Experimentation</text>
+<text x="96" y="360" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12px;font-weight:500;fill:#A6BABF">A parametric model that forecasts energy, cost and carbon under different setups.</text>
+<text x="96" y="382" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#4B4DED">Lead: Ian Nock, IET</text>
+<rect x="951.6" y="362" width="156.4" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="1029.8" y="377" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">HNR to ZERO dashboard</text>
+<rect x="819.2" y="362" width="124.4" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="881.4000000000001" y="377" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">Scenario library</text>
+<rect x="712.4000000000001" y="362" width="98.80000000000001" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="761.8000000000001" y="377" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">SciLab model</text>
+<rect x="44" y="412" width="1080" height="90" rx="12" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<rect x="44" y="412" width="6" height="90" rx="3" style="fill:#FFC116"/>
+<text x="70" y="442" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:22px;font-weight:800;fill:#FFC116">3</text>
+<text x="96" y="442" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;font-weight:700;fill:#FCFCFC">Agentic AI Operational Recommendations</text>
+<text x="96" y="462" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12px;font-weight:500;fill:#A6BABF">Turns scenarios into supply-chain-aware actions, with humans in the loop.</text>
+<text x="96" y="484" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#FFC116">Lead: François Polarczyk, Accedo</text>
+<rect x="958.0" y="464" width="150.0" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="1033.0" y="479" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">MVP loop by IBC 2026</text>
+<rect x="806.4" y="464" width="143.60000000000002" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="878.2" y="479" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">Policy &amp; guardrails</text>
+<rect x="642.0" y="464" width="156.4" height="22" rx="11" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<text x="720.2" y="479" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#FCFCFC">Recommendation engine</text>
+<rect x="1140" y="208" width="56" height="294" rx="12" style="fill:none;stroke:#00BCE7;stroke-width:1"/>
+<text x="1168.0" y="355.0" text-anchor="middle" transform="rotate(-90 1168.0 355.0)" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.5px">FEEDBACK LOOP ↓</text>
+<text x="44" y="532" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.5px">OPEN ARTEFACTS  ·  WHAT THE INDUSTRY GETS BACK</text>
+<rect x="44.0" y="546" width="279.0" height="58" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="183.5" y="571" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12.5px;font-weight:700;fill:#FCFCFC">Observability spec</text>
+<text x="183.5" y="589" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">published framework, OSS on GitHub</text>
+<rect x="335.0" y="546" width="279.0" height="58" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="474.5" y="571" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12.5px;font-weight:700;fill:#FCFCFC">Digital Twin model</text>
+<text x="474.5" y="589" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">parametric specs + scenario templates</text>
+<rect x="626.0" y="546" width="279.0" height="58" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="765.5" y="571" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12.5px;font-weight:700;fill:#FCFCFC">Recommendation blueprints</text>
+<text x="765.5" y="589" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">reference workflow + MVP</text>
+<rect x="917.0" y="546" width="279.0" height="58" rx="10" style="fill:#0B1C21;stroke:#15343B;stroke-width:1"/>
+<text x="1056.5" y="571" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12.5px;font-weight:700;fill:#FCFCFC">IBC 2026 outputs</text>
+<text x="1056.5" y="589" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">articles, panels, live demos</text>
+</svg>

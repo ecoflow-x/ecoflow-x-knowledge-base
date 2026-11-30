@@ -1,0 +1,83 @@
+<svg viewBox="0 0 1240 690" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ecoflow X future planning. A grid of four workstreams against four horizons, Now, Next, Short term and Long term, showing the headline outcome for each workstream in each horizon.">
+<rect x="14" y="14" width="1212" height="662" rx="20" style="fill:#011014;stroke:#15343B;stroke-width:1"/>
+<text x="44" y="54" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:24px;font-weight:800;fill:#FCFCFC">ecoflow<tspan style="fill:#00BCE7"> X</tspan></text>
+<text x="44" y="84" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.5px">FUTURE PLANNING</text>
+<text x="1196" y="84" text-anchor="end" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#A6BABF">draft, open for comment</text>
+<text x="210.0" y="116" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.2px">NOW</text>
+<text x="210.0" y="139" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#FCFCFC">Define the framework</text>
+<text x="459.5" y="116" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.2px">NEXT</text>
+<text x="459.5" y="139" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#FCFCFC">Land and expand</text>
+<text x="709.0" y="116" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.2px">SHORT TERM</text>
+<text x="709.0" y="139" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#FCFCFC">Real world adoption</text>
+<text x="958.5" y="116" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.2px">LONG TERM</text>
+<text x="958.5" y="139" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#FCFCFC">Publish and provoke</text>
+<line x1="210" y1="140" x2="1196" y2="140" style="stroke:#15343B;stroke-width:1"/>
+<rect x="44" y="152" width="4" height="120" rx="2" style="fill:#00BCE7"/>
+<text x="60" y="207.5" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#00BCE7">Observability</text>
+<text x="60" y="226.5" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#00BCE7">framework</text>
+<rect x="210.0" y="152" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="210.0" y="152" width="4" height="120" style="fill:#00BCE7;opacity:.85"/>
+<text x="230.0" y="208.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">v1.0, plus a published</text>
+<text x="230.0" y="226.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">apportionment method</text>
+<rect x="459.5" y="152" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="459.5" y="152" width="4" height="120" style="fill:#00BCE7;opacity:.85"/>
+<text x="479.5" y="199.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Access network, device</text>
+<text x="479.5" y="217.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">cohorts, second</text>
+<text x="479.5" y="235.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">implementation</text>
+<rect x="709.0" y="152" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="709.0" y="152" width="4" height="120" style="fill:#00BCE7;opacity:.85"/>
+<text x="729.0" y="217.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Three external adopters</text>
+<rect x="958.5" y="152" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="958.5" y="152" width="4" height="120" style="fill:#00BCE7;opacity:.85"/>
+<text x="978.5" y="217.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">v2.0, scoped from real use</text>
+<rect x="44" y="280" width="4" height="120" rx="2" style="fill:#8285FF"/>
+<text x="60" y="345.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#8285FF">Digital twin</text>
+<rect x="210.0" y="280" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="210.0" y="280" width="4" height="120" style="fill:#8285FF;opacity:.85"/>
+<text x="230.0" y="336.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Documentation finished, fed</text>
+<text x="230.0" y="354.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">by measured data</text>
+<rect x="459.5" y="280" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="459.5" y="280" width="4" height="120" style="fill:#8285FF;opacity:.85"/>
+<text x="479.5" y="336.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">New scenarios, validation</text>
+<text x="479.5" y="354.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">with the error stated</text>
+<rect x="709.0" y="280" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="709.0" y="280" width="4" height="120" style="fill:#8285FF;opacity:.85"/>
+<text x="729.0" y="336.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">An operator runs it on their</text>
+<text x="729.0" y="354.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">own data</text>
+<rect x="958.5" y="280" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="958.5" y="280" width="4" height="120" style="fill:#8285FF;opacity:.85"/>
+<text x="978.5" y="336.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">A release an operator can</text>
+<text x="978.5" y="354.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">adopt</text>
+<rect x="44" y="408" width="4" height="120" rx="2" style="fill:#FFC116"/>
+<text x="60" y="473.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#FFC116">Agentic AI</text>
+<rect x="210.0" y="408" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="210.0" y="408" width="4" height="120" style="fill:#FFC116;opacity:.85"/>
+<text x="230.0" y="473.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Real data inputs, or retire it</text>
+<rect x="459.5" y="408" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="459.5" y="408" width="4" height="120" style="fill:#FFC116;opacity:.85"/>
+<text x="479.5" y="464.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">One loop, with a measured</text>
+<text x="479.5" y="482.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">before and after</text>
+<rect x="709.0" y="408" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="709.0" y="408" width="4" height="120" style="fill:#FFC116;opacity:.85"/>
+<text x="729.0" y="473.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">One broadcaster pilot</text>
+<rect x="958.5" y="408" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="958.5" y="408" width="4" height="120" style="fill:#FFC116;opacity:.85"/>
+<text x="978.5" y="473.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">A published method</text>
+<rect x="44" y="536" width="4" height="120" rx="2" style="fill:#A6BABF"/>
+<text x="60" y="601.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;font-weight:700;fill:#A6BABF">Future form</text>
+<rect x="210.0" y="536" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="210.0" y="536" width="4" height="120" style="fill:#A6BABF;opacity:.85"/>
+<text x="230.0" y="592.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Entity and MoU decision,</text>
+<text x="230.0" y="610.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">funding outcome known</text>
+<rect x="459.5" y="536" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="459.5" y="536" width="4" height="120" style="fill:#A6BABF;opacity:.85"/>
+<text x="479.5" y="601.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Participation model settled</text>
+<rect x="709.0" y="536" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="709.0" y="536" width="4" height="120" style="fill:#A6BABF;opacity:.85"/>
+<text x="729.0" y="592.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Next IBC position decided</text>
+<text x="729.0" y="610.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">early</text>
+<rect x="958.5" y="536" width="237.5" height="120" rx="10" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="958.5" y="536" width="4" height="120" style="fill:#A6BABF;opacity:.85"/>
+<text x="978.5" y="592.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">Standing organisation, or</text>
+<text x="978.5" y="610.0" style="font-family:'Work Sans',Lato,system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13.5px;font-weight:600;fill:#FCFCFC">deferred</text>
+</svg>

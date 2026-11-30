@@ -1,0 +1,99 @@
+<svg viewBox="0 0 1240 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Streaming value chain: where, what and how Ecoflow X measures">
+<rect x="14" y="14" width="1212" height="442" rx="20" style="fill:#011014;stroke:#15343B;stroke-width:1"/>
+<text x="44" y="54" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:24px;font-weight:800;fill:#FCFCFC">ecoflow<tspan style="fill:#00BCE7"> X</tspan></text>
+<text x="44" y="84" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:700;fill:#00BCE7;letter-spacing:1.5px">STREAMING VALUE CHAIN  ·  WHERE WE MEASURE</text>
+<text x="1196" y="54" text-anchor="end" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:12px;font-weight:600;fill:#A6BABF">origin  →  device</text>
+<rect x="44.0" y="104" width="180.33333333333334" height="316" rx="12" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="44.0" y="104" width="180.33333333333334" height="5" rx="3" style="fill:#FFC116"/>
+<text x="134.16666666666669" y="138" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Origin /</text>
+<text x="134.16666666666669" y="156" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Source</text>
+<text x="134.16666666666669" y="178" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">Quortex on AWS</text>
+<line x1="58.0" y1="192" x2="210.33333333333334" y2="192" style="stroke:#15343B;stroke-width:1"/>
+<text x="58.0" y="214" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">MEASURE</text>
+<text x="58.0" y="230" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">Energy, compute</text>
+<text x="58.0" y="255" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">METHOD</text>
+<text x="58.0" y="271" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">AWS CUR, apportioned</text>
+<rect x="58.0" y="386" width="152.33333333333334" height="22" rx="11" style="fill:none;stroke:#FFC116;stroke-width:1.4"/>
+<text x="134.16666666666669" y="401" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9.5px;font-weight:700;fill:#FFC116;letter-spacing:0.8px">IN PROGRESS</text>
+<path d="M 227.33333333333334 256.0 L 235.33333333333334 262.0 L 227.33333333333334 268.0" style="fill:none;stroke:#A6BABF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<rect x="238.33333333333334" y="104" width="180.33333333333334" height="316" rx="12" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="238.33333333333334" y="104" width="180.33333333333334" height="5" rx="3" style="fill:#FFC116"/>
+<text x="328.5" y="138" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Encode /</text>
+<text x="328.5" y="156" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Package</text>
+<text x="328.5" y="178" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">Quortex / Cortex</text>
+<line x1="252.33333333333334" y1="192" x2="404.6666666666667" y2="192" style="stroke:#15343B;stroke-width:1"/>
+<text x="252.33333333333334" y="214" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">MEASURE</text>
+<text x="252.33333333333334" y="230" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">Transcode + packaging</text>
+<text x="252.33333333333334" y="245" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">energy</text>
+<text x="252.33333333333334" y="270" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">METHOD</text>
+<text x="252.33333333333334" y="286" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">AWS CUR + encoder logs</text>
+<rect x="252.33333333333334" y="386" width="152.33333333333334" height="22" rx="11" style="fill:none;stroke:#FFC116;stroke-width:1.4"/>
+<text x="328.5" y="401" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9.5px;font-weight:700;fill:#FFC116;letter-spacing:0.8px">IN PROGRESS</text>
+<path d="M 421.6666666666667 256.0 L 429.6666666666667 262.0 L 421.6666666666667 268.0" style="fill:none;stroke:#A6BABF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<rect x="432.6666666666667" y="104" width="180.33333333333334" height="316" rx="12" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="432.6666666666667" y="104" width="180.33333333333334" height="5" rx="3" style="fill:#4B4DED"/>
+<text x="522.8333333333334" y="138" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Delivery /</text>
+<text x="522.8333333333334" y="156" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">CDN</text>
+<text x="522.8333333333334" y="178" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">Broadpeak / CloudFront</text>
+<line x1="446.6666666666667" y1="192" x2="599.0" y2="192" style="stroke:#15343B;stroke-width:1"/>
+<text x="446.6666666666667" y="214" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">MEASURE</text>
+<text x="446.6666666666667" y="230" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">Delivery energy</text>
+<text x="446.6666666666667" y="255" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">METHOD</text>
+<text x="446.6666666666667" y="271" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Provider method +</text>
+<text x="446.6666666666667" y="285" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">traffic estimate</text>
+<rect x="446.6666666666667" y="386" width="152.33333333333334" height="22" rx="11" style="fill:none;stroke:#4B4DED;stroke-width:1.4"/>
+<text x="522.8333333333334" y="401" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9.5px;font-weight:700;fill:#4B4DED;letter-spacing:0.8px">PLANNED</text>
+<path d="M 616.0 256.0 L 624.0 262.0 L 616.0 268.0" style="fill:none;stroke:#A6BABF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<rect x="627.0" y="104" width="180.33333333333334" height="316" rx="12" style="fill:#0a1418;stroke:#3d4d52;stroke-width:1.5;stroke-dasharray:4 4"/>
+<rect x="627.0" y="104" width="180.33333333333334" height="5" rx="3" style="fill:#3d4d52"/>
+<text x="717.1666666666666" y="138" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#A6BABF">Access</text>
+<text x="717.1666666666666" y="156" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#A6BABF">Network</text>
+<text x="717.1666666666666" y="178" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">ISP · Wi-Fi · mobile</text>
+<line x1="641.0" y1="192" x2="793.3333333333334" y2="192" style="stroke:#15343B;stroke-width:1"/>
+<text x="641.0" y="214" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#A6BABF;letter-spacing:1px">MEASURE</text>
+<text x="641.0" y="230" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#A6BABF">Edge-to-home leg</text>
+<text x="641.0" y="255" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#A6BABF;letter-spacing:1px">METHOD</text>
+<text x="641.0" y="271" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">No trustworthy method</text>
+<text x="641.0" y="285" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">yet</text>
+<rect x="641.0" y="386" width="152.33333333333334" height="22" rx="11" style="fill:none;stroke:#3d4d52;stroke-width:1.4;stroke-dasharray:4 4"/>
+<text x="717.1666666666666" y="401" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9.5px;font-weight:700;fill:#3d4d52;letter-spacing:0.8px">GAP</text>
+<path d="M 810.3333333333334 256.0 L 818.3333333333334 262.0 L 810.3333333333334 268.0" style="fill:none;stroke:#A6BABF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<rect x="821.3333333333334" y="104" width="180.33333333333334" height="316" rx="12" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="821.3333333333334" y="104" width="180.33333333333334" height="5" rx="3" style="fill:#A6BABF"/>
+<text x="911.5" y="138" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Player /</text>
+<text x="911.5" y="156" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Client</text>
+<text x="911.5" y="178" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">Player app</text>
+<line x1="835.3333333333334" y1="192" x2="987.6666666666667" y2="192" style="stroke:#15343B;stroke-width:1"/>
+<text x="835.3333333333334" y="214" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">MEASURE</text>
+<text x="835.3333333333334" y="230" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">Bitrate, data, idle /</text>
+<text x="835.3333333333334" y="245" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">search</text>
+<text x="835.3333333333334" y="270" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">METHOD</text>
+<text x="835.3333333333334" y="286" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Client-side telemetry</text>
+<rect x="835.3333333333334" y="386" width="152.33333333333334" height="22" rx="11" style="fill:none;stroke:#A6BABF;stroke-width:1.4"/>
+<text x="911.5" y="401" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9.5px;font-weight:700;fill:#A6BABF;letter-spacing:0.8px">EARLY</text>
+<path d="M 1004.6666666666667 256.0 L 1012.6666666666667 262.0 L 1004.6666666666667 268.0" style="fill:none;stroke:#A6BABF;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+<rect x="1015.6666666666667" y="104" width="180.33333333333334" height="316" rx="12" style="fill:#0e252b;stroke:#15343B;stroke-width:1"/>
+<rect x="1015.6666666666667" y="104" width="180.33333333333334" height="5" rx="3" style="fill:#00BCE7"/>
+<text x="1105.8333333333335" y="138" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Device /</text>
+<text x="1105.8333333333335" y="156" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:14px;font-weight:700;fill:#FCFCFC">Display</text>
+<text x="1105.8333333333335" y="178" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10px;font-weight:500;fill:#A6BABF">TV · STB · router</text>
+<line x1="1029.6666666666667" y1="192" x2="1182.0" y2="192" style="stroke:#15343B;stroke-width:1"/>
+<text x="1029.6666666666667" y="214" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">MEASURE</text>
+<text x="1029.6666666666667" y="230" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;font-weight:600;fill:#FCFCFC">Wall-socket power</text>
+<text x="1029.6666666666667" y="255" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:8.5px;font-weight:700;fill:#00BCE7;letter-spacing:1px">METHOD</text>
+<text x="1029.6666666666667" y="271" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Tapo smart plug</text>
+<text x="1029.6666666666667" y="285" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">(direct)</text>
+<rect x="1029.6666666666667" y="386" width="152.33333333333334" height="22" rx="11" style="fill:none;stroke:#00BCE7;stroke-width:1.4"/>
+<text x="1105.8333333333335" y="401" text-anchor="middle" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9.5px;font-weight:700;fill:#00BCE7;letter-spacing:0.8px">LIVE</text>
+<text x="44" y="454" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:9px;font-weight:700;fill:#A6BABF;letter-spacing:1px">CONFIDENCE</text>
+<rect x="140" y="443" width="13" height="13" rx="3" style="fill:none;stroke:#00BCE7;stroke-width:1.4"/>
+<text x="160" y="454" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Direct / live</text>
+<rect x="283.8" y="443" width="13" height="13" rx="3" style="fill:none;stroke:#FFC116;stroke-width:1.4"/>
+<text x="303.8" y="454" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Apportioned / in progress</text>
+<rect x="506.8" y="443" width="13" height="13" rx="3" style="fill:none;stroke:#4B4DED;stroke-width:1.4"/>
+<text x="526.8" y="454" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Planned</text>
+<rect x="611.0" y="443" width="13" height="13" rx="3" style="fill:none;stroke:#A6BABF;stroke-width:1.4"/>
+<text x="631.0" y="454" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Early</text>
+<rect x="702.0" y="443" width="13" height="13" rx="3" style="fill:none;stroke:#3d4d52;stroke-width:1.4"/>
+<text x="722.0" y="454" text-anchor="start" style="font-family:'Work Sans',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:10.5px;font-weight:500;fill:#A6BABF">Not measured (gap)</text>
+</svg>
